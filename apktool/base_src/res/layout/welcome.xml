@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:background="#ff000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView
+        android:id="@id/welcomeScroll"
+        android:background="#ff000000"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:fillViewport="true"
+        android:requiresFadingEdge="vertical">
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:id="@id/linear1"
+            android:padding="16.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextureView
+                android:layout_gravity="center_horizontal"
+                android:id="@id/video_main"
+                android:layout_width="fill_parent"
+                android:layout_height="220.0dip"
+                android:layout_marginLeft="16.0dip"
+                android:layout_marginRight="16.0dip" />
+            <TextView
+                android:textSize="18.0sp"
+                android:textStyle="bold"
+                android:textColor="#ffe0e0e0"
+                android:gravity="center"
+                android:id="@id/textview1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14.0dip"
+                android:text="Welcome to Spark" />
+            <TextView
+                android:textSize="13.0sp"
+                android:textColor="#ffbdbdbd"
+                android:gravity="center"
+                android:id="@id/textview2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20.0dip"
+                android:layout_marginTop="8.0dip"
+                android:layout_marginRight="20.0dip"
+                android:text="Welcome to Spark, the powerful voice assistant designed to simplify your life. With Spark, just speak, and it will handle the rest." />
+            <FrameLayout
+                android:id="@id/features_container"
+                android:visibility="gone"
+                android:clipChildren="true"
+                android:layout_width="fill_parent"
+                android:layout_height="140.0dip"
+                android:layout_marginLeft="20.0dip"
+                android:layout_marginTop="14.0dip"
+                android:layout_marginRight="20.0dip">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:id="@id/layout_features_a"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:id="@id/layout_features_b"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content" />
+                <View
+                    android:layout_gravity="top"
+                    android:id="@id/view_fade_top"
+                    android:layout_width="fill_parent"
+                    android:layout_height="30.0dip" />
+                <View
+                    android:layout_gravity="bottom"
+                    android:id="@id/view_fade_bottom"
+                    android:layout_width="fill_parent"
+                    android:layout_height="30.0dip" />
+            </FrameLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/linear4"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16.0dip">
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="6.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ff757575"
+                        android:gravity="center|left"
+                        android:id="@id/textview7"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:text="Choose the software language"
+                        android:layout_weight="1.0"
+                        android:textAlignment="gravity" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffe0e0e0"
+                        android:id="@id/textview5"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="English" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview6"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Persian" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="6.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ff757575"
+                        android:gravity="center|left"
+                        android:id="@id/textview11"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:text="Choose the conversation language"
+                        android:layout_weight="1.0"
+                        android:textAlignment="gravity" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffe0e0e0"
+                        android:id="@id/textview12"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="English" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview13"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Persian" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="6.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ff757575"
+                        android:gravity="center|left"
+                        android:id="@id/textview_stt_title"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:text="Choose voice recognition engine"
+                        android:layout_weight="1.0"
+                        android:textAlignment="gravity" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffe0e0e0"
+                        android:id="@id/text_stt_vosk"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Vosk (Offline)" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/text_stt_google"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Google (Online)" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="6.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ff757575"
+                        android:gravity="center|left"
+                        android:id="@id/textview_voice_title"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:text="Wake only to my voice"
+                        android:layout_weight="1.0"
+                        android:textAlignment="gravity" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/text_voice_owner"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="My voice" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffe0e0e0"
+                        android:id="@id/text_voice_all"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Everyone" />
+                </LinearLayout>
+                <TextView
+                    android:textSize="11.0sp"
+                    android:textColor="#ff9e9e9e"
+                    android:layout_gravity="left"
+                    android:id="@id/text_voice_reenroll"
+                    android:padding="6.0dip"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Re-record my voice" />
+                <TextView
+                    android:textSize="11.0sp"
+                    android:textColor="#ff757575"
+                    android:gravity="center"
+                    android:id="@id/textview_model_title"
+                    android:padding="8.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Choose Your Model" />
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@id/linear_models"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:id="@id/layout_model_a"
+                        android:focusable="true"
+                        android:clickable="true"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextureView
+                            android:id="@id/video_model_a"
+                            android:layout_width="60.0dip"
+                            android:layout_height="60.0dip" />
+                        <TextView
+                            android:textSize="11.0sp"
+                            android:textColor="#ffe0e0e0"
+                            android:id="@id/text_model_a"
+                            android:paddingTop="4.0dip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Luma" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:id="@id/layout_model_b"
+                        android:focusable="true"
+                        android:clickable="true"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextureView
+                            android:id="@id/video_model_b"
+                            android:layout_width="60.0dip"
+                            android:layout_height="60.0dip" />
+                        <TextView
+                            android:textSize="11.0sp"
+                            android:textColor="#ffbdbdbd"
+                            android:id="@id/text_model_b"
+                            android:paddingTop="4.0dip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Fluxa" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:id="@id/layout_model_c"
+                        android:focusable="true"
+                        android:clickable="true"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextureView
+                            android:id="@id/video_model_c"
+                            android:layout_width="60.0dip"
+                            android:layout_height="60.0dip" />
+                        <TextView
+                            android:textSize="11.0sp"
+                            android:textColor="#ffbdbdbd"
+                            android:id="@id/text_model_c"
+                            android:paddingTop="4.0dip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sola" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:id="@id/layout_model_d"
+                        android:focusable="true"
+                        android:clickable="true"
+                        android:layout_width="0.0dip"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextureView
+                            android:id="@id/video_model_d"
+                            android:layout_width="60.0dip"
+                            android:layout_height="60.0dip" />
+                        <TextView
+                            android:textSize="11.0sp"
+                            android:textColor="#ffbdbdbd"
+                            android:id="@id/text_model_d"
+                            android:paddingTop="4.0dip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Aera" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView
+                    android:textSize="11.0sp"
+                    android:textColor="#ff757575"
+                    android:gravity="center"
+                    android:id="@id/textview17"
+                    android:padding="8.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Choose Your Conversation Style" />
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@id/linear10"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffe0e0e0"
+                        android:id="@id/textview18"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Coda" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview19"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nexa" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview23"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Velora" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview20"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Strata" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview21"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Oriel" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="#ffbdbdbd"
+                        android:id="@id/textview22"
+                        android:padding="6.0dip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Zyra" />
+                </LinearLayout>
+                <TextView
+                    android:textSize="11.0sp"
+                    android:textColor="#ff757575"
+                    android:gravity="center"
+                    android:id="@id/textview_features_title"
+                    android:paddingTop="18.0dip"
+                    android:paddingBottom="6.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Features" />
+                <Switch
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/switch_calls"
+                    android:padding="10.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:thumb="@drawable/sw_thumb"
+                    android:text="Handle incoming calls"
+                    android:track="@drawable/sw_track" />
+                <Switch
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/switch_sms"
+                    android:padding="10.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:thumb="@drawable/sw_thumb"
+                    android:text="Read incoming SMS"
+                    android:track="@drawable/sw_track" />
+                <Switch
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/switch_notif"
+                    android:padding="10.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:thumb="@drawable/sw_thumb"
+                    android:text="Read notifications"
+                    android:track="@drawable/sw_track" />
+                <Switch
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/switch_charger"
+                    android:padding="10.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:thumb="@drawable/sw_thumb"
+                    android:text="Charger announcements"
+                    android:track="@drawable/sw_track" />
+                <Switch
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/switch_bubble"
+                    android:padding="10.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:thumb="@drawable/sw_thumb"
+                    android:text="Floating button"
+                    android:track="@drawable/sw_track" />
+                <Switch
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/switch_auto_alert"
+                    android:padding="10.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="false"
+                    android:thumb="@drawable/sw_thumb"
+                    android:text="Pop up for new messages"
+                    android:track="@drawable/sw_track" />
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/linear_terms"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="6.0dip"
+                android:layout_marginTop="16.0dip"
+                android:layout_marginRight="6.0dip">
+                <TextView
+                    android:textSize="16.0sp"
+                    android:textStyle="bold"
+                    android:textColor="#ffe0e0e0"
+                    android:gravity="center"
+                    android:id="@id/textview_terms_title"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Terms and Privacy" />
+                <TextView
+                    android:textSize="12.0sp"
+                    android:textColor="#ffbdbdbd"
+                    android:id="@id/textview_terms_body"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12.0dip"
+                    android:text=""
+                    android:lineSpacingMultiplier="1.2" />
+                <CheckBox
+                    android:textSize="12.0sp"
+                    android:textColor="#ffe0e0e0"
+                    android:id="@id/checkbox_terms"
+                    android:paddingLeft="8.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16.0dip"
+                    android:button="@drawable/check_box_custom"
+                    android:text="I accept the terms and conditions" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatButton
+                android:textSize="13.0sp"
+                android:textStyle="bold"
+                android:textColor="#ff000000"
+                android:id="@id/textview3"
+                android:background="@drawable/btn_rounded_white"
+                android:layout_width="150.0dip"
+                android:layout_height="44.0dip"
+                android:layout_marginTop="32.0dip"
+                android:layout_marginBottom="24.0dip"
+                android:text="Next" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

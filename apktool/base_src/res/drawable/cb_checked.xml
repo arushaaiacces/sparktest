@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center"
+        android:height="22.0dip"
+        android:width="22.0dip">
+        <shape
+            android:shape="rectangle">
+            <solid
+                android:color="#ffffffff" />
+            <corners
+                android:radius="6.0dip" />
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:height="22.0dip"
+        android:width="22.0dip"
+        android:drawable="@drawable/ic_check" />
+</layer-list>

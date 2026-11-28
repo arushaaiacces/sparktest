@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/rootLayout"
+    android:background="#ff000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <VideoView
+        android:id="@id/videoView"
+        android:layout_width="250.0dip"
+        android:layout_height="250.0dip"
+        android:layout_centerInParent="true" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:textSize="14.0sp"
+        android:textStyle="bold"
+        android:textColor="#ff000000"
+        android:id="@id/btnPermission"
+        android:background="@drawable/btn_rounded_white"
+        android:visibility="gone"
+        android:layout_width="160.0dip"
+        android:layout_height="45.0dip"
+        android:layout_marginBottom="40.0dip"
+        android:text="تایید دسترسی"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true" />
+</RelativeLayout>
